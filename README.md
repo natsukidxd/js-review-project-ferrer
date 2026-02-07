@@ -1,2 +1,2 @@
-# JavaScript Review Project by write_your_full_name
+# JavaScript Review Project by Krist Dave B. Ferrer
 This project is a review of JavaScript concept, from beginner to advanced.
